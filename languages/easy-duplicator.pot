@@ -1,0 +1,258 @@
+# Copyright (C) 2025 Bayzid Mia
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Easy Duplicator 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/easy-duplicator\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-11-08T23:52:06+01:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: easy-duplicator\n"
+
+#. Plugin Name of the plugin
+#: easy-duplicator.php
+msgid "Easy Duplicator"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: easy-duplicator.php
+msgid "https://wordpress.org/plugins/easy-duplicator"
+msgstr ""
+
+#. Description of the plugin
+#: easy-duplicator.php
+msgid "Duplicate posts, pages, custom post types, and taxonomies with one click. Fast, lightweight, and fully extensible."
+msgstr ""
+
+#. Author of the plugin
+#: easy-duplicator.php
+msgid "Bayzid Mia"
+msgstr ""
+
+#. Author URI of the plugin
+#: easy-duplicator.php
+msgid "https://profiles.wordpress.org/bayziddev"
+msgstr ""
+
+#: easy-duplicator.php:108
+#: includes/class-duplicator-core.php:192
+#: includes/class-duplicator-settings.php:194
+#: includes/class-duplicator-settings.php:296
+#: includes/class-duplicator-taxonomy.php:222
+msgid "(Copy)"
+msgstr ""
+
+#. translators: %s: Post title.
+#. translators: %s: Term name.
+#: includes/class-duplicator-admin.php:99
+#: includes/class-duplicator-taxonomy.php:105
+#, php-format
+msgid "Duplicate \"%s\""
+msgstr ""
+
+#: includes/class-duplicator-admin.php:103
+#: includes/class-duplicator-taxonomy.php:109
+msgid "Duplicate"
+msgstr ""
+
+#: includes/class-duplicator-admin.php:161
+msgid "Are you sure you want to duplicate this item?"
+msgstr ""
+
+#: includes/class-duplicator-admin.php:162
+msgid "Item duplicated successfully!"
+msgstr ""
+
+#: includes/class-duplicator-admin.php:163
+msgid "An error occurred. Please try again."
+msgstr ""
+
+#: includes/class-duplicator-admin.php:179
+msgid "Settings"
+msgstr ""
+
+#: includes/class-duplicator-core.php:66
+#: includes/class-duplicator-taxonomy.php:121
+msgid "Security check failed."
+msgstr ""
+
+#: includes/class-duplicator-core.php:73
+msgid "No post to duplicate."
+msgstr ""
+
+#: includes/class-duplicator-core.php:80
+msgid "Post not found."
+msgstr ""
+
+#: includes/class-duplicator-core.php:85
+msgid "You do not have permission to duplicate this content."
+msgstr ""
+
+#: includes/class-duplicator-settings.php:58
+msgid "Easy Duplicator Settings"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:59
+msgid "Easy Duplicator"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:79
+msgid "General Settings"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:87
+msgid "Enable for Posts"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:93
+msgid "Allow duplicating posts"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:99
+msgid "Enable for Pages"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:105
+msgid "Allow duplicating pages"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:111
+msgid "Enable for Custom Post Types"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:117
+msgid "Allow duplicating custom post types"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:123
+msgid "Copy Taxonomies"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:129
+msgid "Copy categories, tags, and custom taxonomies"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:136
+msgid "Duplication Options"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:143
+msgid "Duplicated Post Status"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:150
+msgid "Draft"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:151
+msgid "Published"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:152
+msgid "Pending Review"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:153
+msgid "Private"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:160
+msgid "Duplicated Post Author"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:167
+msgid "Current User"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:168
+msgid "Original Author"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:175
+msgid "Title Prefix"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:182
+msgid "Text to add before the title (optional)"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:188
+msgid "Title Suffix"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:195
+msgid "Text to add after the title"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:204
+msgid "Configure which content types can be duplicated."
+msgstr ""
+
+#: includes/class-duplicator-settings.php:211
+msgid "Configure how duplicated content should be handled."
+msgstr ""
+
+#: includes/class-duplicator-settings.php:318
+msgid "Save Settings"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:323
+msgid "How to Use"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:325
+msgid "Go to Posts, Pages, or any custom post type list"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:326
+msgid "Hover over any item to see the \"Duplicate\" link"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:327
+msgid "Click \"Duplicate\" to create a copy"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:328
+msgid "You will be redirected to edit the duplicated item"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:331
+msgid "Developer Hooks"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:332
+msgid "Developers can extend the plugin using these filters and actions:"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:334
+msgid "Filter post data before duplication"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:335
+msgid "Filter meta keys to exclude"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:336
+msgid "Action after post duplication"
+msgstr ""
+
+#: includes/class-duplicator-settings.php:337
+msgid "Action after taxonomy duplication"
+msgstr ""
+
+#: includes/class-duplicator-taxonomy.php:129
+msgid "Invalid term or taxonomy."
+msgstr ""
+
+#: includes/class-duplicator-taxonomy.php:136
+msgid "Term not found."
+msgstr ""
+
+#: includes/class-duplicator-taxonomy.php:142
+msgid "You do not have permission to duplicate this term."
+msgstr ""
